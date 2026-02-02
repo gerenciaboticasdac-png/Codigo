@@ -1,0 +1,8 @@
+{
+  "terminal_id": "TID-NOTIF-01",
+  "hospital_code": "H001",
+  "floor": "PLANTA1",
+  "area": "EMERGENCIA",
+  "api_url": "http://localhost:3020",
+  "pollInterval": 2000
+}

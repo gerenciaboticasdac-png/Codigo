@@ -1,0 +1,44 @@
+
+{
+  "short_name": "CódigoRojo",
+  "name": "Código Rojo Emergencias DR.PRONTO",
+  "description": "Sistema de alertas médicas de emergencia",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#dc2626",
+  "background_color": "#0f172a",
+  "orientation": "any",
+  "scope": "/",
+  "categories": ["medical", "emergency", "health"],
+  "lang": "es",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Nueva Alerta",
+      "short_name": "Alerta",
+      "description": "Crear nueva alerta de emergencia",
+      "url": "/?action=new-alert",
+      "icons": [
+        {
+          "src": "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

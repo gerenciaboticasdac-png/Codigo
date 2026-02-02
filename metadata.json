@@ -1,0 +1,8 @@
+{
+  "name": "DR.PRONTO - Alerta Médica",
+  "description": "Sistema crítico de gestión de Código Rojo DR.PRONTO con conexión directa a base de datos PostgreSQL.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
